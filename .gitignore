@@ -1,0 +1,11 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+gcp-project-495017-7646ec1e9e8c.json
+
+# Virtual environments
+.venv
